@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quote-server": {
+      "command": "node",
+      "args": ["/absolute/path/to/quote-server/quote-server.js"]
+    }
+  }
+}

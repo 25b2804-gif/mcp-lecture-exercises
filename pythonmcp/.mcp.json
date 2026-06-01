@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "calculator": {
+      "command": "uv run python",
+      "args": ["server.py"],
+      "disabled": false,
+      "alwaysAllow": []
+    }
+  }
+}

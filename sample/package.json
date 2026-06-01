@@ -1,0 +1,14 @@
+{
+  "name": "quote-server",
+  "version": "1.0.0",
+  "description": "A simple MCP server that provides motivational quotes",
+  "type": "module",
+  "main": "quote-server.js",
+  "scripts": {
+    "start": "node quote-server.js",
+    "dev": "node quote-server.js"
+  },
+  "keywords": ["mcp", "server", "quotes"],
+  "author": "",
+  "license": "MIT"
+}
